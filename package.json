@@ -1,0 +1,1 @@
+{ "name": "wahhid-perfume", "private": true, "engines": { "node": ">=22.5" }, "scripts": { "start": "node server.js" } }
